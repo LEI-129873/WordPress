@@ -15,7 +15,7 @@ Site WordPress com o meu CV, executado com Docker Compose (Engenharia de Softwar
 - URL: http://localhost/wp-admin
 - Porta: 80
 - Utilizador: `admin129873`
-- Password: `<a tua senha>`
+- Password: `bomdiateste`
 
 ## Estrutura
 
@@ -29,9 +29,5 @@ Site WordPress com o meu CV, executado com Docker Compose (Engenharia de Softwar
 ## Como executar
 
 1. Criar um ficheiro `.env` com `MYSQL_ROOT_PASSWORD`, `MYSQL_USER` e `MYSQL_PASSWORD`.
-2. `docker compose up -d`
-3. Restaurar a base de dados (Windows):
-
-       cmd /c "docker exec -i wordpress-db-1 mysql -uroot -p<MYSQL_ROOT_PASSWORD> wordpress < db\backup.sql"
-
-4. Abrir http://localhost
+2. `docker compose up -d`. Na primeira execução, o MySQL importa automaticamente o `db/backup.sql`.
+3. Abrir http://localhost (site) ou http://localhost/wp-admin (administração).
